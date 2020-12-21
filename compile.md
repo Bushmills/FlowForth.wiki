@@ -1,0 +1,1 @@
+The [bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) written target compiler named [compile](https://github.com/Bushmills/FlowForth/blob/master/compile), reading source code of programs for the [[VM]], generating [[VM]] executable output files. It's meant to be eventually replaced by a interpreter/compiler running on the [[VM]] if performance allows.
