@@ -1,2 +1,4 @@
 [test programs](https://github.com/Bushmills/FlowForth/tree/master/code)  
-Extension .prog is test program source code, .code are compiled and VM executable.  
+Extensions:
+* .prog: test program source code. Human readable, sort of.  
+* .code: compiled and VM executable.  
