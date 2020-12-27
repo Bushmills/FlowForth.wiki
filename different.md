@@ -9,7 +9,7 @@ Strings, string literals:
    to an additional stack, the string stack, as one single item.
 
    This currently affects stack effect of words, dealing with strings, nota bene of type.  Rather than removing
-   two items from user stack, type now removed one single item from string stack, without effect on data stack.
+   two items from user stack, type now removes one single item from string stack, without effect on data stack.
 
    It is considered to provide an additional set of words, rather than repurposing standard words. However, the
    leading double quotes to denote strings will continue to show the effect that no seperating space between
