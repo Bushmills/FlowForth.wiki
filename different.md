@@ -8,7 +8,7 @@ Strings, string literals:
    double quotes, input is parsed to the closing double quotes. The characters in between are then pushed
    to an additional stack, the string stack, as one single item.
 
-   This currently affect stack effect of words, dealing with strings, nota bene of type.  Rather than removing
+   This currently affects stack effect of words, dealing with strings, nota bene of type.  Rather than removing
    two items from user stack, type now removed one single item from string stack, without effect on data stack.
 
    It is considered to provide an additional set of words, rather than repurposing standard words. However, the
