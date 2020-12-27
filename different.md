@@ -14,4 +14,4 @@ Strings, string literals:
    It is considered to provide an additional set of words, rather than repurposing standard words. However, the
    leading double quotes to denote strings will continue to show the effect that no seperating space between
    doubles quotes and first character of string is needed.    "this is a string",  rather than " this is a string".
-   While you still can add a leading space, it will be part of the string literal.
+   While you still can add a leading space, it will become part of the string literal.
